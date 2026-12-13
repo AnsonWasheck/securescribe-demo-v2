@@ -166,7 +166,7 @@ body { margin: 0; background: #f1ece7; }
 <div id="capture-screen" hidden>
 <main class="display" aria-label="Encounter capture workspace"><div id="preview-root"></div></main>
 <footer class="chart-actions" aria-label="Patient chart actions">
-  <a href="./documentation.html" data-manual>Document manually</a>
+  <button type="button" class="back-control" data-manual aria-expanded="false" aria-controls="inline-note">Document manually</button>
   <button type="button" class="back-control" data-return hidden>Back to capture</button>
   <span class="chart-status" role="status"></span>
   <button type="button" data-save disabled>Review note</button>
@@ -176,6 +176,7 @@ body { margin: 0; background: #f1ece7; }
 <script defer src="./chart-assets/recognition.js"></script>
 <script defer src="./chart-assets/engine.js"></script>
 <script defer src="./chart-assets/shift-store.js"></script>
+<script defer src="./chart-assets/chartside-bridge.js"></script>
 <script defer src="./chart-assets/intake.js"></script>
 <script defer src="./chart-assets/patient-context.js"></script>
 <script type="module" src="./recording-consent.js"></script>
