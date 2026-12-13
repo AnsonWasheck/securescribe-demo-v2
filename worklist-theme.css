@@ -1,0 +1,25 @@
+/* Shared chart palette. */
+:root {
+  --canvas: #f1ece6;
+  --header: #faf7f3;
+  --panel: #fffdf9;
+  --paper: #fffdf9;
+  --ink: #302f2d;
+  --muted: #695f54;
+  --line: #d7ccc0;
+  --rule: #e1d8cd;
+  --blue: #184d65;
+  --blue-fill: #185b75;
+  --blue-wash: #e5eff2;
+  --missing: #734820;
+  --missing-wash: #f1dfc2;
+}
+
+::selection { color: #123e50; background: #badce9; }
+
+.button, .chart-header .primary { border-radius: 4px; }
+.button.primary:hover:not(:disabled) {
+  background: #10475e;
+  border-color: #10475e;
+}
+.button.secondary:hover:not(:disabled) { border-color: #84a7b6; }
