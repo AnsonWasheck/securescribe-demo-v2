@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <script>
+// Keep the static shell inert until the deferred chart scripts have set
+// patient-specific links and restored the right draft for this tab.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelector(".workspace[inert]")?.removeAttribute("inert");
+}, {once:true});
 window.navigation?.addEventListener("navigate", function early(event) {
   if (window.ShiftStore) navigation.removeEventListener("navigate", early);
   else if (!event.destination.sameDocument) window.pendingChartNavigation = event;
@@ -26,7 +31,7 @@ window.navigation?.addEventListener("navigate", function early(event) {
   <link rel="stylesheet" href="./chart-assets/index.css">
 </head>
 <body class="worklist-page">
-  <div class="workspace">
+  <div inert class="workspace">
     <header class="sheet shift-header">
       <a class="brand" id="overview-nav" href="./" aria-current="page"><img src="./assets/securescribe.svg" width="31" height="18" alt="">SecureScribe</a>
       <div class="shift-time">
